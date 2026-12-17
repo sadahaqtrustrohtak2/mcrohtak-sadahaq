@@ -1,0 +1,700 @@
+/* ========================================================================== */
+/* SADAHAQ MOBILE BROWSER VIEW (MANDATORY ON ALL DEVICES)                     */
+/* Domain: https://mcrohtak.airohtak.sadahaq.online                     */
+/* Strict mobile viewport, zero visible scrollbars (touch scroll active),     */
+/* ultra-compact concise spacing, zero unwanted gaps between text/sections.   */
+/* ========================================================================== */
+
+/* -------------------------------------------------------------------------- */
+/* 1. SCROLLBAR REMOVAL: INVISIBLE SCROLLBARS WITH TOUCH/WHEEL SCROLL ACTIVE   */
+/* -------------------------------------------------------------------------- */
+html,
+body,
+*,
+*::before,
+*::after {
+  scrollbar-width: none !important; /* Firefox */
+  -ms-overflow-style: none !important; /* IE 10+ / Edge */
+}
+
+::-webkit-scrollbar {
+  display: none !important; /* WebKit / Chromium */
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+::-webkit-scrollbar-thumb,
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  display: none !important;
+  background: transparent !important;
+}
+
+/* Touch & Wheel Scrolling fully preserved and optimized */
+html,
+body,
+.table-responsive,
+.mcr-table-wrap,
+#portalNavDrawer,
+div,
+main,
+section,
+article {
+  -webkit-overflow-scrolling: touch !important;
+  touch-action: auto !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 2. Global Viewport Framing: Centered Mobile Browser View on ALL Screens    */
+/* -------------------------------------------------------------------------- */
+html {
+  background-color: #EDE8E0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  min-height: 100vh !important;
+  font-size: 13.5px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: hidden !important;
+}
+
+body {
+  width: 100% !important;
+  max-width: 440px !important; /* Constrain to authentic mobile phone viewport */
+  min-width: 320px !important;
+  margin: 0 auto !important;
+  min-height: 100vh !important;
+  background-color: #FFFDF9 !important;
+  box-shadow: 0 0 35px rgba(44, 24, 16, 0.16) !important;
+  position: relative !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+  color: #2C1810 !important;
+  -webkit-font-smoothing: antialiased !important;
+  padding-bottom: 58px !important; /* Compact space for persistent bottom nav bar */
+}
+
+@media (max-width: 440px) {
+  body {
+    max-width: 100% !important;
+    box-shadow: none !important;
+  }
+}
+
+.dialog-off-canvas-main-canvas {
+  width: 100% !important;
+  max-width: 440px !important;
+  margin: 0 auto !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  touch-action: pan-y !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+  padding: 0 !important;
+}
+.dialog-off-canvas-main-canvas::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+.layout-container,
+.page-wrapper {
+  width: 100% !important;
+  max-width: 440px !important;
+  margin: 0 auto !important;
+  overflow-x: hidden !important;
+  padding: 0 !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 3. ZERO UNWANTED GAPS: CONTAINER & GRID NORMALIZATION                      */
+/* -------------------------------------------------------------------------- */
+.container,
+.container-fluid,
+.container-sm,
+.container-md,
+.container-lg,
+.container-xl,
+.container-xxl {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-left: 6px !important;
+  padding-right: 6px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.row {
+  margin-left: -3px !important;
+  margin-right: -3px !important;
+}
+
+.row > [class*="col-"] {
+  padding-left: 3px !important;
+  padding-right: 3px !important;
+}
+
+.col-md-3, .col-md-4, .col-md-6, .col-md-8, .col-md-12,
+.col-lg-3, .col-lg-4, .col-lg-6, .col-lg-8, .col-lg-12,
+.col-xl-3, .col-xl-4, .col-xl-6 {
+  width: 100% !important;
+  max-width: 100% !important;
+  flex: 0 0 100% !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 4. DELETED SECTIONS (As per user screenshots mcr.PNG, mcr2.PNG, mcr3.PNG)  */
+/* -------------------------------------------------------------------------- */
+/* Screenshot 1: Top Header Utility Bar */
+.top-header-wrap .top-header,
+.top-header,
+#block-mc-theme-toputility,
+.menu--utility-menu,
+.region-utility,
+.top-header-content {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  overflow: hidden !important;
+}
+
+.top-header-wrap {
+  background: transparent !important;
+  border-bottom: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Screenshot 2: Hamburger Toggle Button */
+#block-mc-theme-menutoggle,
+#block-mc-theme-menutoggle-2,
+.push-menu-toggle,
+.main-header #block-mc-theme-menutoggle,
+button.push-menu-toggle,
+.layout-push-navigation {
+  display: none !important;
+  visibility: hidden !important;
+  width: 0 !important;
+  height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  overflow: hidden !important;
+}
+
+/* Screenshot 3: Empty News Ticker Marquee */
+.news-ticker,
+.block-views-blocknews-events-block-3,
+#block-mc-theme-views-block-news-events-block-3 {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  overflow: hidden !important;
+}
+
+/* Desktop Horizontal Navbar */
+#block-mc-theme-mainnavigation,
+.region-primary-menu,
+.navbar-expand-lg .navbar-nav,
+nav.menu--main:not(.slide-in-menu) {
+  display: none !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 5. Streamlined Header: Compact Centered Logo & Branding                    */
+/* -------------------------------------------------------------------------- */
+.main-header {
+  padding: 4px 8px !important;
+  background-color: #FFFDF9 !important;
+  border-bottom: 1.5px solid #D4AF37 !important;
+  box-shadow: 0 1px 4px rgba(44, 24, 16, 0.08) !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  min-height: auto !important;
+  margin: 0 !important;
+}
+
+.main-header .container,
+.main-header .main-header-content,
+.main-header .row {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  width: 100% !important;
+}
+
+.main-header .navbar-brand,
+.main-header .header-logo,
+.main-header #block-mc-theme-sitebranding,
+.main-header #block-mc-theme-headerlogo {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  text-decoration: none !important;
+}
+
+.main-header img,
+.logo-section img {
+  max-height: 36px !important;
+  width: auto !important;
+  object-fit: contain !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 6. Ultra-Compact Page Title Banners & Concise Breadcrumbs                  */
+/* -------------------------------------------------------------------------- */
+.block-page-title-block,
+.block-page-title-block .page-title-banner {
+  background: #FFF8F0 !important;
+  background-image: none !important;
+  border-bottom: 1px solid #D4AF37 !important;
+  padding: 3px 8px !important;
+  margin: 0 !important;
+  min-height: auto !important;
+  width: 100% !important;
+}
+
+.block-page-title-block .page-title-banner .content {
+  padding: 2px 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  min-height: auto !important;
+}
+
+.block-page-title-block .page-title-banner .content .title,
+.block-page-title-block .page-title-banner .content h1,
+h1.title {
+  color: #2C1810 !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+  line-height: 1.25 !important;
+}
+
+body.page-node-type-page .block-system-breadcrumb-block,
+.block-system-breadcrumb-block {
+  margin-top: 2px !important;
+  margin-bottom: 2px !important;
+}
+
+.breadcrumb {
+  background: #F5EDE0 !important;
+  border: 1px solid #E0D5C7 !important;
+  border-radius: 4px !important;
+  padding: 2px 6px !important;
+  margin: 2px 0 4px 0 !important;
+  font-size: 10px !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+}
+
+.breadcrumb-item a {
+  color: #C85A32 !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+.breadcrumb-item.active {
+  color: #5C4033 !important;
+  font-weight: 700 !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 7. Concise Typography & Zero Unwanted Text Gaps                            */
+/* -------------------------------------------------------------------------- */
+main[role="main"],
+article.node,
+.region-content,
+.layout-content {
+  padding: 3px 6px !important;
+  margin: 0 !important;
+}
+
+h1, .page-title {
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  color: #2C1810 !important;
+  margin: 3px 0 2px 0 !important;
+  padding: 0 !important;
+  line-height: 1.25 !important;
+}
+
+h2 {
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  color: #5C4033 !important;
+  margin: 3px 0 2px 0 !important;
+  padding: 0 !important;
+  line-height: 1.25 !important;
+}
+
+h3 {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: #C85A32 !important;
+  margin: 2px 0 1px 0 !important;
+  padding: 0 !important;
+  line-height: 1.2 !important;
+}
+
+h4, h5, h6 {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  margin: 2px 0 1px 0 !important;
+  padding: 0 !important;
+}
+
+p, li {
+  font-size: 11px !important;
+  line-height: 1.35 !important;
+  color: #2C1810 !important;
+  margin-top: 0 !important;
+  margin-bottom: 3px !important;
+  padding: 0 !important;
+}
+
+ul, ol {
+  padding-left: 14px !important;
+  margin: 0 0 3px 0 !important;
+}
+
+article img, .field--name-body img {
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 4px !important;
+  margin: 4px 0 !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 8. Home Page Section Compaction: Squashing 40px Desktop Margins           */
+/* -------------------------------------------------------------------------- */
+.hero-section {
+  padding: 2px 0 !important;
+  margin: 0 !important;
+}
+
+.officials-section {
+  padding: 4px 0 !important;
+  margin: 0 !important;
+}
+
+.section-header {
+  margin-bottom: 4px !important;
+  padding: 0 !important;
+}
+
+.section-header h2 {
+  font-size: 13.5px !important;
+  margin: 0 0 2px 0 !important;
+}
+
+.dashboard-stats {
+  padding: 4px 0 !important;
+  margin: 0 !important;
+}
+
+.emergency-grid {
+  margin-bottom: 4px !important;
+}
+
+.emergency-alert {
+  padding: 6px 8px !important;
+  margin-bottom: 4px !important;
+  border-radius: 6px !important;
+}
+
+.footer-content,
+.footer-combo {
+  margin-bottom: 4px !important;
+  padding: 2px 0 !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 9. Structured Responsive Tables: Zero Collision & Clean Panning            */
+/* -------------------------------------------------------------------------- */
+.table-responsive,
+.mcr-table-wrap {
+  width: 100% !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  margin: 4px 0 6px 0 !important;
+  border: 1px solid #E0D5C7 !important;
+  border-radius: 6px !important;
+  background: #FFFDF9 !important;
+  box-shadow: 0 1px 3px rgba(44, 24, 16, 0.05) !important;
+}
+
+.table-scroll-hint {
+  font-size: 9px !important;
+  color: #5C4033 !important;
+  font-weight: 700 !important;
+  padding: 2px 6px !important;
+  text-align: right !important;
+  display: block !important;
+  background: #FFF8F0 !important;
+  border: 1px dashed #D4AF37 !important;
+  border-radius: 4px !important;
+  margin-bottom: 2px !important;
+}
+
+table.table,
+.tabled__table {
+  margin-bottom: 0 !important;
+  border-collapse: collapse !important;
+  font-size: 10.5px !important;
+}
+
+table.table th,
+.tabled__table th {
+  background: #FFF8F0 !important;
+  color: #2C1810 !important;
+  font-weight: 800 !important;
+  font-size: 10px !important;
+  border-bottom: 1.5px solid #D4AF37 !important;
+  padding: 5px 4px !important;
+  white-space: nowrap !important;
+  text-align: left !important;
+}
+
+table.table td,
+.tabled__table td {
+  font-size: 10px !important;
+  padding: 4px 4px !important;
+  vertical-align: middle !important;
+  border-top: 1px solid #F5EDE0 !important;
+  color: #2C1810 !important;
+  line-height: 1.25 !important;
+}
+
+table.table tr:nth-child(even) td,
+.tabled__table tr:nth-child(even) td {
+  background-color: #FAF5EE !important;
+}
+
+.tabled,
+.tabled__wrapper,
+.tabled__navigation {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.tel-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 3px !important;
+  background: #197D09 !important;
+  color: #FFFDF9 !important;
+  padding: 2px 6px !important;
+  border-radius: 3px !important;
+  font-size: 9.5px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+.badge-pdf {
+  display: inline-block !important;
+  background: #C85A32 !important;
+  color: #FFFDF9 !important;
+  padding: 1px 5px !important;
+  border-radius: 3px !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  white-space: nowrap !important;
+}
+
+.badge-designation {
+  background: #F5EDE0 !important;
+  color: #5C4033 !important;
+  border: 1px solid #D4AF37 !important;
+  padding: 1px 5px !important;
+  border-radius: 3px !important;
+  font-size: 9.5px !important;
+  font-weight: 700 !important;
+}
+
+.btn-table-action,
+table a.btn,
+table td a[href$=".pdf"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 2px !important;
+  background: #C85A32 !important;
+  color: #FFFDF9 !important;
+  padding: 2px 6px !important;
+  border-radius: 3px !important;
+  font-size: 9.5px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 10. Persistent 5-Tab Bottom Navigation & Slide-up Drawer                   */
+/* -------------------------------------------------------------------------- */
+#mobileBottomNav {
+  position: fixed !important;
+  bottom: 0 !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: 100% !important;
+  max-width: 440px !important;
+  height: 50px !important;
+  background: #FFFDF9 !important;
+  border-top: 1.5px solid #D4AF37 !important;
+  display: flex !important;
+  justify-content: space-around !important;
+  align-items: center !important;
+  z-index: 99999 !important;
+  box-shadow: 0 -2px 8px rgba(44, 24, 16, 0.1) !important;
+  padding: 0 2px !important;
+  margin: 0 !important;
+}
+
+.bottom-nav-item {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+  color: #5C4033 !important;
+  font-size: 9.5px !important;
+  font-weight: 700 !important;
+  background: transparent !important;
+  border: none !important;
+  cursor: pointer !important;
+  padding: 2px 4px !important;
+  flex: 1 !important;
+  text-align: center !important;
+  line-height: 1.15 !important;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+.bottom-nav-item:hover,
+.bottom-nav-item:active,
+.bottom-nav-item.active {
+  color: #C85A32 !important;
+}
+
+.bottom-nav-icon {
+  font-size: 15px !important;
+  margin-bottom: 1px !important;
+  line-height: 1 !important;
+}
+
+#portalDrawerBackdrop {
+  display: none;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: rgba(44, 24, 16, 0.5) !important;
+  z-index: 999998 !important;
+}
+
+#portalNavDrawer {
+  display: none;
+  position: fixed !important;
+  bottom: 50px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: 100% !important;
+  max-width: 440px !important;
+  max-height: 75vh !important;
+  background: #FFFDF9 !important;
+  border-top-left-radius: 14px !important;
+  border-top-right-radius: 14px !important;
+  box-shadow: 0 -4px 18px rgba(44, 24, 16, 0.25) !important;
+  z-index: 999999 !important;
+  overflow-y: auto !important;
+  padding: 10px 10px 16px 10px !important;
+  border: 1.5px solid #D4AF37 !important;
+  border-bottom: none !important;
+}
+
+.drawer-link {
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  padding: 5px 6px !important;
+  background: #FFF8F0 !important;
+  border: 1px solid #E0D5C7 !important;
+  border-radius: 5px !important;
+  color: #2C1810 !important;
+  font-size: 10.5px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 11. Ultra-Compact Footer                                                   */
+/* -------------------------------------------------------------------------- */
+footer.layout-footer-content,
+.layout-footer-content {
+  background: #2C1810 !important;
+  color: #FFFDF9 !important;
+  padding: 6px 6px 2px 6px !important;
+  font-size: 10px !important;
+}
+
+footer.layout-footer-content .footer-logo img {
+  max-height: 24px !important;
+  width: auto !important;
+  margin-bottom: 2px !important;
+}
+
+footer.layout-footer-content .footer-description {
+  font-size: 9.5px !important;
+  line-height: 1.25 !important;
+  color: #E0D5C7 !important;
+  margin-bottom: 4px !important;
+}
+
+footer.layout-footer-content h2,
+footer.layout-footer-content h4 {
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  color: #D4AF37 !important;
+  margin: 3px 0 2px 0 !important;
+}
+
+footer.layout-footer-content ul.menu {
+  padding-left: 0 !important;
+  list-style: none !important;
+}
+
+footer.layout-footer-content ul.menu li a {
+  font-size: 9.5px !important;
+  padding: 1px 0 !important;
+  color: #FFFDF9 !important;
+  text-decoration: none !important;
+}
+
+#block-mc-theme-copyright {
+  font-size: 9px !important;
+  color: #E0D5C7 !important;
+  text-align: center !important;
+  padding-top: 3px !important;
+  margin-top: 3px !important;
+  border-top: 1px solid rgba(212, 175, 55, 0.25) !important;
+  margin-bottom: 12px !important;
+}

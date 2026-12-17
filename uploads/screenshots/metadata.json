@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "screenshot_20261118_171629_9446.png",
+    "original_name": "mcr4.PNG",
+    "url": "/uploads/screenshots/screenshot_20261118_171629_9446.png",
+    "size_bytes": 40026,
+    "size_kb": 39.1,
+    "note": "Reference screenshot",
+    "timestamp": "2026-11-18 17:16:29",
+    "timestamp_epoch": 1795002389.446617,
+    "save_path": "/root/screenshots/mcr/screenshot_20261118_171629_9446.png",
+    "directory": "/root/screenshots/mcr"
+  },
+  {
+    "filename": "screenshot_20261118_170201_1420.png",
+    "original_name": "mcr3.PNG",
+    "url": "/uploads/screenshots/screenshot_20261118_170201_1420.png",
+    "size_bytes": 6463,
+    "size_kb": 6.3,
+    "note": "Reference screenshot",
+    "timestamp": "2026-11-18 17:02:01",
+    "timestamp_epoch": 1795001521.420616,
+    "save_path": "/root/screenshots/mcr/screenshot_20261118_170201_1420.png",
+    "directory": "/root/screenshots/mcr"
+  }
+]
